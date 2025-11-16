@@ -23,6 +23,8 @@
 ## دمو
 [https://learnpath-lms.vercel.app](https://learnpath-lms.vercel.app)
 
+``` admin: admin@learnpath.com ```
+
 ## نصب
 ```bash
 git clone https://github.com/mohsen-ir/learnpath-lms.git
